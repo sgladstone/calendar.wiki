@@ -9,7 +9,7 @@ Project at Drupal.org:  https://www.drupal.org/sandbox/fountaintribe/2830659
 ## Download Now:
 https://github.com/sgladstone/calendar/releases/latest
 
-## Dependencies:
+## Drupal7 Dependencies:
 **Requires [Views](https://www.drupal.org/project/views) and the [Date API](https://www.drupal.org/project/date) (packaged with the Date module).**
 
 **DO NOT install this with the "Calendar" module.**
