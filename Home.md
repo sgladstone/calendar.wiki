@@ -5,3 +5,10 @@ There is a configuration screen so that you have full control over which items y
 If the [CiviCRM module](https://www.drupal.org/project/civicrm) is installed and the user is logged in, then they will see birthdays and wedding anniversaries as well. For additional open source modules and extensions that integrate with CiviCRM, check out [CiviShul](https://wiki.civicrm.org/confluence/display/CRMDOC/CiviShul+Cookbook) and http://CiviCRM.org
 
 Project at Drupal.org:  https://www.drupal.org/sandbox/fountaintribe/2830659
+
+## Download Now:
+https://github.com/sgladstone/calendar/releases/latest
+## Dependencies:
+Requires Views and the Date API (packaged with the Date module).
+
+DO NOT install this with the "Calendar" module.
