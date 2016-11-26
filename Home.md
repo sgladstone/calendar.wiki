@@ -12,4 +12,4 @@ https://github.com/sgladstone/calendar/releases/latest
 ## Drupal7 Dependencies:
 **Requires [Views](https://www.drupal.org/project/views) and the [Date API](https://www.drupal.org/project/date) (packaged with the Date module).**
 
-**DO NOT install this with the "Calendar" module.**
+**DO NOT install this with the "[Calendar](https://www.drupal.org/project/calendar)" module.**
